@@ -1,0 +1,17 @@
+[
+  {"id": "q01", "question": "What is the Model Context Protocol, and what are its main building blocks (servers, clients, tools, resources, prompts)?", "uses_corpus": true},
+  {"id": "q02", "question": "How does LangGraph's StateGraph model state, nodes and edges, and when would you use conditional edges?", "uses_corpus": true},
+  {"id": "q03", "question": "What transports does MCP support and what are the trade-offs between stdio and HTTP-based transports?", "uses_corpus": true},
+  {"id": "q04", "question": "What is retrieval-augmented generation (RAG), and what are common failure modes in production RAG systems?", "uses_corpus": false},
+  {"id": "q05", "question": "What is LLM-as-a-judge evaluation, and what biases (position, verbosity, self-preference) have been reported?", "uses_corpus": false},
+  {"id": "q06", "question": "Compare DuckDuckGo-based search and Tavily as search backends for LLM agents.", "uses_corpus": false},
+  {"id": "q07", "question": "What is path traversal, and what are recommended defenses when exposing file access to an AI agent?", "uses_corpus": false},
+  {"id": "q08", "question": "What is n8n, how is it licensed, and how do its triggers and HTTP Request node work?", "uses_corpus": false},
+  {"id": "q09", "question": "What are the main differences between the ReAct pattern and plan-and-execute agent architectures?", "uses_corpus": false},
+  {"id": "q10", "question": "What is prompt injection, and why is it a particular risk for tool-using agents that browse the web?", "uses_corpus": false},
+  {"id": "q11", "question": "How do vector databases such as pgvector, Qdrant and Chroma differ for small-scale RAG projects?", "uses_corpus": false},
+  {"id": "q12", "question": "What does JSON-RPC 2.0 specify, and how is it used by the Model Context Protocol?", "uses_corpus": true},
+  {"id": "q13", "question": "What are the benefits and risks of multi-agent LLM systems compared with a single agent with tools?", "uses_corpus": false},
+  {"id": "q14", "question": "How does FastAPI use Python type hints and Pydantic for request validation?", "uses_corpus": false},
+  {"id": "q15", "question": "What checkpointing and human-in-the-loop features does LangGraph provide?", "uses_corpus": true}
+]

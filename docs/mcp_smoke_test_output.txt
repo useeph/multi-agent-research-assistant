@@ -1,0 +1,11 @@
+tools: ['web_search', 'read_local_file', 'list_corpus_files']
+query: LangGraph checkpointing human-in-the-loop
+  - Build a Human-in-the-Loop AI Agent with LangGraph | https://www.analyticsvidhya.com/blog/2026/10/human-in-the-loop-ai-agent-langgraph/
+  - LangGraph in Production: Human-in-the-Loop, Checkpointing | https://www.locionic.com/en/blog/langgraph-human-in-the-loop-state-persistence
+  - Decoding Human-in-the-Loop and Checkpointing in LangGraph | https://medium.com/@shubhamsingh_31435/decoding-human-in-the-loop-and-checkpointing-in-langgraph-8c7388e968a6
+query: Model Context Protocol specification
+  - Model Context Protocol - Wikipedia | https://en.wikipedia.org/wiki/Model_Context_Protocol
+  - Specification - Model Context Protocol | https://modelcontextprotocol.io/specification/2025-06-18
+  - Model Context Protocol Specification | https://modelcontextprotocol.info/specification/
+list_corpus_files: ["langgraph.md", "model_context_protocol.md", "README.md"]
+traversal attempt: ERROR: Path escapes the corpus directory.

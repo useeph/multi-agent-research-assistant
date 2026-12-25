@@ -20,7 +20,7 @@ class SandboxError(ValueError):
 
 
 def corpus_root() -> Path:
-    return Path(os.environ.get("RA_CORPUS_DIR", DEFAULT_CORPUS_DIR)).resolve()
+    return Path(os.environ.get("RA_CORPUS_DIR") or DEFAULT_CORPUS_DIR).resolve()
 
 
 def resolve_in_sandbox(relative_path: str, root: Path | None = None) -> Path:

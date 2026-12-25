@@ -1,0 +1,4 @@
+[
+  {"name": "A_baseline_prompt", "model": "claude-sonnet-5-5", "writer_prompt": "baseline", "max_subquestions": 3, "max_tool_calls": 3},
+  {"name": "B_strict_prompt",   "model": "claude-sonnet-5-5", "writer_prompt": "strict",   "max_subquestions": 3, "max_tool_calls": 3}
+]

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import os
+import time
 
 from mcp.server.fastmcp import FastMCP
 
@@ -31,10 +32,22 @@ def _search_tavily(query: str, max_results: int) -> list[dict]:
     ]
 
 
-def _search_ddg(query: str, max_results: int) -> list[dict]:
+def _search_ddg(query: str, max_results: int, attempts: int = 3) -> list[dict]:
+    """DuckDuckGo/metasearch via `ddgs`. Free backends are flaky, so retry a few times."""
     from ddgs import DDGS
 
-    results = DDGS().text(query, max_results=max_results)
+    last_exc: Exception | None = None
+    results: list[dict] = []
+    for i in range(attempts):
+        try:
+            results = DDGS().text(query, max_results=max_results)
+            if results:
+                break
+        except Exception as exc:  # ddgs raises on "No results found" / rate limits
+            last_exc = exc
+        time.sleep(1.0 * (i + 1))
+    if not results and last_exc is not None:
+        raise last_exc
     return [
         {"title": r.get("title", ""), "url": r.get("href", ""), "snippet": r.get("body", "")}
         for r in results
